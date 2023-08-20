@@ -7,7 +7,7 @@ Per prima cosa, è necessario clonare la repository sulla propria macchina in lo
 L'intera repository è ora disponibile localmente e può essere modificata a proprio piacere.
 
 ## Compilazione ed esecuzione codice  
-_N.B. Il codice proposto fa uso della libreria SFML per la visualizzazione grafica. Perché il codice compili correttamente, è necessario che questa_
+_N.B. Il codice proposto fa uso della libreria [SFML](https://www.sfml-dev.org/) per la visualizzazione grafica. Perché il codice compili correttamente, è necessario che questa_
 _sia presente sulla propria macchina. È inoltre necessario l'uso di un X server per la gestione dell'interfaccia grafica_
 
 Lo script Bash _compile_execute.sh_ permette di compilare ed eseguire contemporaneamente il codice. Per far partire la simulazione grafica, basta allora digitare:
