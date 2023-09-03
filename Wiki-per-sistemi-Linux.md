@@ -17,7 +17,7 @@ La compilazione avviene grazie allo strumento di automazione CMake. In particola
 `$ cmake --build build`
 
 
-Se tutto procede correttamente, nella cartella `build` verranno prodotti due eseguibili, `HopfieldNetwork.out` e `HopfieldNetwork.t'. Il primo esclude la visualizzazione grafica della matrice sinaptica per una maggiore fluidità del codice. Per eseguirne uno, è necessario il comando:
+Se tutto procede correttamente, nella cartella `build` verranno prodotti due eseguibili, `HopfieldNetwork.out` e `HopfieldNetwork.t`. Il primo esclude la visualizzazione grafica della matrice sinaptica per una maggiore fluidità del codice. Per eseguirne uno, è necessario il comando:
 
 `$ build/HopfieldNetwork.out`
 
