@@ -9,6 +9,8 @@ L'intera repository è ora disponibile localmente e può essere modificata a pro
 ## Compilazione ed esecuzione codice  
 _N.B. Il codice proposto fa uso della libreria [SFML](https://www.sfml-dev.org/) per la visualizzazione grafica. Perché il codice compili correttamente, è necessario che questa_
 _sia presente sulla propria macchina. È inoltre necessario l'uso di un X server per la gestione dell'interfaccia grafica_
+
+
 La compilazione avviene grazie allo strumento di automazione CMake. In particolare, basterà digitare sul proprio terminale:
 
 `$ cmake -S ./source -B ./build -DBUILD_TESTING=ON`
@@ -17,13 +19,15 @@ La compilazione avviene grazie allo strumento di automazione CMake. In particola
 `$ cmake --build build`
 
 
-Se tutto procede correttamente, nella cartella `build` verranno prodotti due eseguibili, `HopfieldNetwork.out` e `HopfieldNetwork.t`. Il primo esclude la visualizzazione grafica della matrice sinaptica per una maggiore fluidità del codice. Per eseguirne uno, è necessario il comando:
+Se tutto procede correttamente, nella cartella `build` verranno prodotti due eseguibili, `HopfieldNetwork.out` e `HopfieldNetwork.t`. Il primo esclude la visualizzazione grafica della matrice sinaptica per una maggiore fluidità del codice. Per eseguirne uno:
 
 `$ build/HopfieldNetwork.out`
 
 
 # Utilizzo della simulazione
 La simulazione è pronta per essere impiegata. Inizialmente la rete di Hopfield è inizializzata casualmente e la matrice sinaptica è identicamente nulla.
+***
+
 Il pulsante _shuffle neurons_ permette di mescolare randomicamente lo stato di attivazione dei neuroni visualizzati (nero acceso, grigio spento). Per salvare una memoria, basta premere il pulsante `save memory` e la matrice delle sinapsi verrà automaticamente aggiornata secondo la regola di Hebbs. Per far evolvere naturalmente il sistema (secondo le regole di trasformazione predefinite), basta premere il tasto `Space`. Per rimuovere le memorie già salvate, pulsante `remove memories`.
 
 ### Parametri della simulazione
